@@ -64,7 +64,7 @@ body {
 }
 
 .titulo-box h1 {
-  font-size: 36px;
+  font-size: 31px;
   font-weight: 700;
   color: #020617;
   margin-bottom: 90px;
@@ -104,7 +104,7 @@ body {
 
 .value {
   display: block;
-  font-size: 26px;
+  font-size: 20px;
   font-weight: 700;
   color: #0f172a;
   margin-top: 5px;
